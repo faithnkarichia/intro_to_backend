@@ -1,0 +1,27 @@
+{
+  "name": "intro_to_backend",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "learning express",
+  
+  "homepage": "https://github.com/faithnkarichia/intro_to_backend#readme",
+  "bugs": {
+    "url": "https://github.com/faithnkarichia/intro_to_backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faithnkarichia/intro_to_backend.git"
+  },
+  "license": "ISC",
+  "author": "faith nkarichia",
+  
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.1"
+  }
+}
